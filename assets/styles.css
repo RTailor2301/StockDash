@@ -1,0 +1,32 @@
+.filtering {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+.parent {
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+#day_dropdown_comp {
+    width: 200px;
+}
+
+.filtering label {
+    margin-right: 10px;
+    margin-left: 10px;
+}
+
+.graphs {
+    display: flex;
+    flex-direction: row;
+}
+
+.graph1, .graph2 {
+    width: 48%;
+    height: 500px;
+}
+
+
